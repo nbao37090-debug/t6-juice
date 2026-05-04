@@ -1,0 +1,91 @@
+body{font-family:Arial;background:#eee}
+
+.header{background:#222}
+
+.nav-bar{background:#e74c2c;padding:12px 0}
+
+.nav-left a{
+    color:#fff;
+    margin-right:30px;
+    text-decoration:none;
+    font-size:14px;
+    opacity:0.9;
+}
+
+.nav-left a.active{
+    background:#d8431f;
+    padding:8px 15px;
+    border-radius:2px;
+    opacity:1;
+}
+
+.nav-right{
+    font-size:14px;
+    display:flex;
+    align-items:center;
+    gap:5px;
+}
+
+.hero{
+    background:linear-gradient(to right,#2c2f33,#1f2327);
+    padding:80px 0;
+}
+
+.category-title{
+    background:#333;
+    color:#fff;
+    padding:10px;
+}
+
+.card{
+    border:none;
+    background:#f7f7f7;
+}
+
+.card h6{color:#e74c2c}
+
+/* SHOP NOW */
+.btn-shop{
+    background:#8faab3;
+    color:#000;
+    border:none;
+    padding:10px 25px;
+    border-radius:25px;
+    font-size:13px;
+    transition:0.3s;
+}
+
+.btn-shop:hover{
+    background:#7c97a0;
+}
+
+/* ADD TO CART */
+.btn-cart{
+    background:#8faab3;
+    color:#fff;
+    border:none;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:12px;
+    transition:0.3s;
+}
+
+.btn-cart:hover{
+    background:#7c97a0;
+}
+
+footer{
+    background:#e74c2c;
+    color:#fff;
+}
+
+.back-top{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+}
+
+.back-top img{width:40px}
+.mb-3{
+    color: #e74c2c;
+}
